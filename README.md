@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏛️ SRM Hostel Management System (VDP)
+# 🏛️ HostelOS-Enterprise-Student-Residential-Management-Platform
 
 ### *Enterprise-Grade Hostel Operations Platform*
 
